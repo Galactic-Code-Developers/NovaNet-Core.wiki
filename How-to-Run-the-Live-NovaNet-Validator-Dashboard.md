@@ -1,4 +1,4 @@
-## **🚀 How to Run the Live NovaNet Validator Dashboard**
+## **How to Run the Live NovaNet Validator Dashboard**
 1️⃣ **Clone & Install**
 ```sh
 git clone https://github.com/Galactic-Code-Developers/NovaNet-Dashboard.git
